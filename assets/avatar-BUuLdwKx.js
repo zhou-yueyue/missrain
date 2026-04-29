@@ -1,0 +1,1 @@
+var e=`/missrain/assets/avatar-CJsRCID-.png`;export{e as t};
